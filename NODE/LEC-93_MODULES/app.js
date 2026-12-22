@@ -1,5 +1,12 @@
-const fs = require("node:fs");
-const os = require("node:os");
+
+import chat from "./chat.mjs"
+import {hi} from "./chat.mjs"
+import os from "node:os"
+import fs from "node:fs"
+import fsP from "node:fs/promises"
+
+// const os = require("node:os");
+// const fs = require("node:fs");
 console.log(1);
 fs.writeFileSync("a.txt","I am learning file handling");
 console.log("2");
@@ -17,7 +24,7 @@ fs.writeFile("a.txt","I am learning file handling",(err)=>{
 console.log("2");
 //the above part is synchronous callback function .
 
-const fsP = require("node:fs/promises");
+// const fsP = require("node:fs/promises");
 async function writeFile(params){
     try{
         await fsP.writeFile("a.txt","I am frustrated and very confused about my career that where would I be heading .",()=>{
@@ -62,3 +69,7 @@ readJson();
 
 console.log(os.arch());
 console.log(os.uptime());
+
+chat.chat();
+chat.hi();
+hi();
