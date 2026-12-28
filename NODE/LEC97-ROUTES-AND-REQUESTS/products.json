@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Wireless Mouse", "category": "Electronics", "price": 599 },
+  { "id": 2, "name": "Mechanical Keyboard", "category": "Electronics", "price": 2499 },
+  { "id": 3, "name": "Bluetooth Headphones", "category": "Electronics", "price": 1999 },
+  { "id": 4, "name": "USB-C Charger", "category": "Electronics", "price": 899 },
+  { "id": 5, "name": "Cotton T-Shirt", "category": "Clothing", "price": 399 },
+  { "id": 6, "name": "Denim Jeans", "category": "Clothing", "price": 1299 },
+  { "id": 7, "name": "Hooded Sweatshirt", "category": "Clothing", "price": 1099 },
+  { "id": 8, "name": "Winter Jacket", "category": "Clothing", "price": 2999 },
+  { "id": 9, "name": "Running Shoes", "category": "Footwear", "price": 2199 },
+  { "id": 10, "name": "Leather Sandals", "category": "Footwear", "price": 799 },
+  { "id": 11, "name": "Formal Shoes", "category": "Footwear", "price": 1899 },
+  { "id": 12, "name": "Non-Stick Frying Pan", "category": "Kitchen", "price": 749 },
+  { "id": 13, "name": "Electric Kettle", "category": "Kitchen", "price": 999 },
+  { "id": 14, "name": "Mixer Grinder", "category": "Kitchen", "price": 3299 },
+  { "id": 15, "name": "JavaScript Guide", "category": "Books", "price": 650 },
+  { "id": 16, "name": "C++ Programming", "category": "Books", "price": 550 },
+  { "id": 17, "name": "Mystery Novel", "category": "Books", "price": 299 },
+  { "id": 18, "name": "Yoga Mat", "category": "Sports", "price": 499 },
+  { "id": 19, "name": "Cricket Bat", "category": "Sports", "price": 1499 },
+  { "id": 20, "name": "Football", "category": "Sports", "price": 699 }
+]
